@@ -1,4 +1,4 @@
--- МОБИЛЬНАЯ ВЕРСИЯ ДЛЯ DELTA X / ARCEUS X (ANDROID/IOS)
+-- MOBILE SKIN STEALER FOR DELTA X / ARCEUS X
 local Players = game:GetService("Players")
 local LocalPlayer = Players.LocalPlayer
 
@@ -118,7 +118,7 @@ local function refreshList()
                 status.Text = "🎯 ЦЕЛЬ: " .. plr.Name
                 status.TextColor3 = Color3.fromRGB(255, 200, 50)
                 stealBtn.BackgroundColor3 = Color3.fromRGB(0, 200, 100)
-                wait(0.5)
+                task.wait(0.5)
                 stealBtn.BackgroundColor3 = Color3.fromRGB(220, 50, 50)
             end)
             
@@ -160,7 +160,7 @@ local function stealSkin(target)
         status.Text = "✅ УКРАДЕНО " .. #stolen .. " предметов!"
         status.TextColor3 = Color3.fromRGB(100, 255, 100)
         stealBtn.BackgroundColor3 = Color3.fromRGB(0, 255, 0)
-        wait(1)
+        task.wait(1)
         stealBtn.BackgroundColor3 = Color3.fromRGB(220, 50, 50)
     else
         status.Text = "⚠️ У " .. target.Name .. " нет одежды!"
